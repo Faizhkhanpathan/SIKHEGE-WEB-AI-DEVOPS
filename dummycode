@@ -1,0 +1,64 @@
+<!-- Shradha khapra html,css and all notes :    https://drive.google.com/drive/folders/1wfNTKinBAV6CCxaI5lfSnnRFAYpy0uEl?usp=share_link
+
+<!-- --------------------------------------------------------------------------------------------------------------------------------- -->
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <style type="text/tailwindcss">
+         @theme {
+          --color-clifford: #da373d;
+        } 
+        
+      </style>
+     <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+    <div class="h-screen w-full  bg-gray-400 flex justify-center">
+        <div id="mydivid" class="h-50 w-50 bg-black m-35 rounded-2xl" ></div>
+        <button id="mybtn" class="border 2xl h-10 w-25 text-center relative top-90 right-70 ">Click me</button>
+        </div>
+   
+
+    <script>
+        let btncli=document.getElementById('mybtn')
+        let recdiv = document.getElementById('mydivid')
+
+
+        const handlemouseevent =()=>{
+            console.log("click");
+            recdiv.style.background="yellow";
+            recdiv.classList.add("Hello");
+        }
+
+        const onmousemovenment =()=>{
+             console.log("onmousemovement function run");
+             recdiv.classList.add("rotateback")
+        }
+
+        const onmouseoriginal = () =>{
+            recdiv.classList.add("onmouseoriginally")
+        }
+btncli.addEventListener("click",handlemouseevent)
+btncli.addEventListener("mouseup",onmousemovenment)
+// btncli.addEventListener("mouseup",onmouseoriginal)
+
+
+    
+//    document.getElementById('btn').onclick= ()=>{
+//     alert("hello Faiz");
+//    }
+//    document.getElementById('btn1').addEventListener('click', function(){
+//     alert("Faiz bhai bolte");
+//    })
+//    document.getElementById('btn1').addEventListener('mousehover', function(){
+//     alert("Faiz bhai bolte");
+//    })
+    </script>
+</body>
+</html> -->

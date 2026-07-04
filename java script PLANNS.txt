@@ -1,0 +1,30 @@
+                                                      MY JOURNEY
+------------------------------------------------------------------------------------------------------------------------------------------   
+
+                                         TASK COMPLETED AND REVISION  (WEBSITES AND AI INTEGRATED WEB APP ENGINNER)
+--------------------------------------------------------------------------------------------------------------------------------------------
+                                          // For java script  
+
+For notes prefer video   : PART 1:  https://youtu.be/13gLB6hDHR8?si=hO-8kygXQ_XNniyO   // COMPLETED
+                           PART 2:  https://www.youtube.com/watch?v=YwsOCN8woA8
+
+notes : https://github.com/thapatechnical/javascript-starter-file-p-1/tree/master/WorldBestJSCourse
+
+
+// For Backend  (Node js)  (MONGODB)(EXPRESS)  : https://www.youtube.com/playlist?list=PLzjZaW71kMwScTRKzoasdyB1sX-a9EbFp  // COMPLETED
+
+// RAECT JS :   https://youtu.be/3LRZRSIh_KE?si=P1FOhezwo-UNT6vk
+
+// NEXT JS  :  https://www.youtube.com/live/12NDVrqybWc?si=hpA7g9OAAT1VoJEK
+
+//  AI AWARE NESS ALL FOR DEV : https://www.youtube.com/watch?v=CBYfXlP7ppQ 
+
+//   PYTHON ONE SHORT : https://www.youtube.com/playlist?list=PLGjplNEQ1it8-0CmoljS5yeV-GlKSUEt0
+
+// AIML :
+
+
+
+
+ 
+  

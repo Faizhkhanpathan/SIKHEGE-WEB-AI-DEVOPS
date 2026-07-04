@@ -1,0 +1,118 @@
+// 1)What is an object ?
+ 
+// object is a fundamental part in javascript ,providing a way to grouup 
+// realated data and function together ,in javascript, an object is 
+// a collection of key-value pairs 
+
+// synatx - 
+
+// obj = {}
+
+// -------------------------------------------------------------
+
+// 1. Object Literal
+
+
+
+//This is the simplest, most common, and 
+// fastest way to create a single object. You define a comma-separated 
+// list of key-value pairs wrapped inside curly braces {}
+
+
+// const user = {
+//     name: "Alice",
+//     age: 25,
+//     greet: function() {
+//       console.log(`Hello, my name is ${this.name}`);
+//     }
+//   };
+  
+//   user.greet(); // Hello, my name is Alice
+
+// -------------------------------------------------------------
+
+
+// 2. The new Object() ConstructorThis method uses the standard built-in Object
+//  constructor to build an empty object. You then append properties manually 
+//  using dot or bracket notation2. The new Object() ConstructorThis method uses the standard built-in Object constructor to build an empty object. You then append properties manually using dot or bracket notation2. The new Object() ConstructorThis method uses the standard built-in Object constructor to build a
+// n empty object. You then append properties manually using dot or bracket notation
+
+
+// const user = new Object();
+// user.name = "Alice";
+// user.age = 25;
+
+
+
+// (Note: It is generally recommended to use the cleaner object literal {} syntax over new Object() as it is shorter and more performant
+// --------------------------------------------------------------------------------------
+
+
+
+// 3. Constructor Functions
+
+
+// If you need to create multiple similar objects, a constructor function acts as a reusable blueprint. You invoke it using the new keyword
+
+
+
+// function Person(name, age) {
+//     this.name = name;
+//     this.age = age;
+//     this.greet = function() {
+//       console.log(`Hello, my name is ${this.name}`);
+//     };
+//   }
+  
+//   const user1 = new Person("Alice", 25);
+//   const user2 = new Person("Bob", 30);
+
+
+
+// ----------------------------------------------------------------------------------------------------------------
+
+
+// 4. ES6 ClassesIntroduced in modern JavaScript, classes are
+//  syntactical sugar over the traditional prototype-based inheritance system. They
+//   provide a much cleaner syntax for Object-Oriented Programming (OOP
+
+
+//     class Person {
+//         constructor(name, age) {
+//           this.name = name;
+//           this.age = age;
+//         }
+      
+//         greet() {
+//           console.log(`Hello, my name is ${this.name}`);
+//         }
+//       }
+      
+//       const user1 = new Person("Alice", 25);
+
+
+
+// -------------------------------------------------------------------------------------------
+
+
+// 5. Object.create() MethodThis method allows you to create a new object using an existing object as its prototype. This is highly useful for managing custom inheritance chains without constructor functions
+
+
+// const personPrototype = {
+//     greet: function() {
+//       console.log(`Hello, my name is ${this.name}`);
+//     }
+//   };
+  
+//   // Creates a new object inherited from personPrototype
+//   const user = Object.create(personPrototype);
+//   user.name = "Alice";
+//   user.age = 25;
+  
+//   user.greet(); // Hello, my name is Alice
+
+
+
+//------------------------------
+
+

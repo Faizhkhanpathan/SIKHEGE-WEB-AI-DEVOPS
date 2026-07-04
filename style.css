@@ -1,0 +1,15 @@
+.Hello{
+    border-radius: 100%;
+    translate: 300px;
+    transform: rotate(300px);
+    transition-duration: 3s;
+}
+.rotateback{
+    translate: -300px; 
+}
+/* .onmouseoriginally{
+    translate: 0px;
+    border-radius: 0%;
+    background-color: black;
+
+} */

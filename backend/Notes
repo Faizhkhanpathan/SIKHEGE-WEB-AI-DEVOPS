@@ -1,0 +1,24 @@
+express intro
+
+1. Express.js (Web Framework)Express.js is a minimal and flexible Node.js web application framework that provides a robust set of features for building
+ web and mobile applications, as well as RESTful APIs. It simplifies server-side coding and handles the heavy lifting of routing and middleware
+
+ ----------------
+ build backend applications using Express.js (the standard Node.js web framework) or design visual openers using Adobe Expres
+
+ -----------------
+ 
+
+ 2)RESTful APIs aise rules ya tareeqe hote hain jinse do alag-alag softwares (apps) internet ke zariye aapas mein baat karte hain aur data share karte hain
+
+
+ Kese kaam karta hai?Yeh standard internet (HTTP) methods use karta hain
+
+
+ GET: Data mangwane ke liye (Read).
+ POST: Naya data bhejne ya create karne ke liye.
+ PUT/PATCH: Data update karne ke liye.
+ DELETE: Data delete karne ke liye
+
+
+ ---------------------------------------
